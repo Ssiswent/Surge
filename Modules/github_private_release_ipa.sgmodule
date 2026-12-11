@@ -1,12 +1,12 @@
 #!name=GitHub 私有 Release IPA 下载
-#!desc=通过 GitHub Release Assets API 下载指定仓库的 IPA；自动解析 Tag 和 Asset ID。Token 仅在本地模块参数填写。
+#!desc=通过 GitHub Release Assets API 下载指定账号下所有有权限仓库的 IPA；自动解析 Tag 和 Asset ID。Token 仅在本地模块参数填写。
 #!author=Ssiswent
 #!category=下载工具
-#!arguments=Repository:OWNER/REPO,Token:REPLACE_ME
-#!arguments-desc=Repository：仓库的 owner/repo；Token：仅有该仓库读取权限的 GitHub PAT，不含 Bearer 前缀。
+#!arguments=Owner:Ssiswent,Token:REPLACE_ME
+#!arguments-desc=Owner：GitHub 用户名或组织名（* 表示任意有权限的账号）；Token：具备目标仓库读取权限的 GitHub PAT，不含 Bearer 前缀。
 
 [Script]
-GitHub_Private_Release_IPA = type=http-request,pattern=^https:\/\/github\.com\/[^/?#]+\/[^/?#]+\/releases\/download\/[^?#]+\.ipa(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/Ssiswent/Surge/677dffb8b4411f5693147794c5857d2a2c6b872f/Scripts/github_private_release_ipa.js,argument="{{{Repository}}}|{{{Token}}}",requires-body=false,timeout=25
+GitHub_Private_Release_IPA = type=http-request,pattern=^https:\/\/github\.com\/[^/?#]+\/[^/?#]+\/releases\/download\/[^?#]+\.ipa(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/Ssiswent/Surge/e01bee4b1ceafca03003c44aeb3ff58fe15c340a/Scripts/github_private_release_ipa.js,argument="{{{Owner}}}|{{{Token}}}",requires-body=false,timeout=25
 
 [MITM]
 hostname = %APPEND% github.com
