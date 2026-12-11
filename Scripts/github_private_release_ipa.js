@@ -1,5 +1,5 @@
 // GitHub private Release IPA download helper for Surge.
-// v1.0.0 — PAT is supplied only via the local module arguments.
+// v1.1.0 — PAT is supplied only via the local module arguments.
 (function () {
   "use strict";
 
@@ -21,11 +21,12 @@
 
   // The two arguments are entered locally, never committed.
   var args = (typeof $argument === "string" ? $argument : "").split("|");
-  var repo = (args[0] || "").trim();
+  var owner = (args[0] || "").trim();
   var token = (args[1] || "").trim();
-  var repoMatch = /^([A-Za-z0-9-]+)\/([A-Za-z0-9_.-]+)$/.exec(repo);
-  if (!repoMatch || repoMatch[2] === "." || repoMatch[2] === ".." || args.length !== 2 ||
-      repo.toLowerCase() !== (match[1] + "/" + match[2]).toLowerCase()) {
+  // An owner matches all of that account's repositories; '*' opts in to any owner.
+  if (args.length !== 2 || !/^(?:[A-Za-z0-9-]+|\*)$/.test(owner) ||
+      match[2] === "." || match[2] === ".." ||
+      (owner !== "*" && owner.toLowerCase() !== match[1].toLowerCase())) {
     $done({});
     return;
   }
@@ -47,11 +48,11 @@
   }
 
   var base = "https://api.github.com/repos/" +
-    encodeURIComponent(repoMatch[1]) + "/" + encodeURIComponent(repoMatch[2]);
+    encodeURIComponent(match[1]) + "/" + encodeURIComponent(match[2]);
   var common = {
     "Authorization": "Bearer " + token,
     "X-GitHub-Api-Version": "2022-11-28",
-    "User-Agent": "Surge-GitHub-Release-IPA/1.0.0"
+    "User-Agent": "Surge-GitHub-Release-IPA/1.1.0"
   };
   var metadataHeaders = Object.assign({}, common, {"Accept": "application/vnd.github+json"});
 
