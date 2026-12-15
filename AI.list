@@ -143,6 +143,8 @@ DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-KEYWORD,copilot
 DOMAIN,default.exp-tas.com
 DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,githubassets.com
 PROCESS-NAME,"/Applications/GitHub Copilot.app/"
 
 # NAME: Copilot
