@@ -33,14 +33,22 @@ DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,observeit.net
 DOMAIN-SUFFIX,openai.com,extended-matching
+# ChatGPT / Codex login, experiments and downloads
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN,cdn.openaimerge.com
+DOMAIN,cdn.workos.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,setup.workos.com
+DOMAIN,images.workoscdn.com
+DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,turn.livekit.cloud
-DOMAIN-SUFFIX,auth.openai.com,extended-matching
-DOMAIN-SUFFIX,sentinel.openai.com
 DOMAIN-KEYWORD,openai
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
@@ -86,7 +94,6 @@ DOMAIN-KEYWORD,claude
 DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,anthropic-com.ghost.io
-DOMAIN,raw.githubusercontent.com
 DOMAIN,formulae.brew.sh
 DOMAIN,cdn.growthbook.io
 DOMAIN,browser-intake-us5-datadoghq.com
@@ -94,6 +101,9 @@ DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN-SUFFIX,claudemcpcontent.com
+# Claude sign-in and Claude Code / Codex npm installs
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN,registry.npmjs.org
 DOMAIN-SUFFIX,modelcontextprotocol.io
 IP-CIDR,160.79.104.0/23,no-resolve
 IP-CIDR6,2607:6bc0::/48,no-resolve
@@ -139,12 +149,35 @@ DOMAIN-SUFFIX,colab.research.google.com
 DOMAIN-SUFFIX,developerprofiles.google.com
 DOMAIN-SUFFIX,googleusercontent.com
 
-# Github Copilot
+# GitHub / Actions / Packages / Codespaces / Copilot
 DOMAIN-KEYWORD,copilot
 DOMAIN,default.exp-tas.com
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,githubapp.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,github.dev
+DOMAIN-SUFFIX,github.io
+DOMAIN-SUFFIX,githubstatus.com
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,gh.io
+DOMAIN-SUFFIX,git.io
+DOMAIN-SUFFIX,github.blog
+DOMAIN-SUFFIX,githubnext.com
+DOMAIN-SUFFIX,ghe.com
+# GitHub-specific cloud hosts from https://api.github.com/meta
+DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net
+DOMAIN-WILDCARD,production-copilot-host*.webpubsub.azure.com
+DOMAIN,mavenregistryv2prod.blob.core.windows.net
+DOMAIN,npmregistryv2prod.blob.core.windows.net
+DOMAIN,nugetregistryv2prod.blob.core.windows.net
+DOMAIN,rubygemsregistryv2prod.blob.core.windows.net
+DOMAIN,github-cloud.s3.amazonaws.com
+DOMAIN,github-com.s3.amazonaws.com
+DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
+DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
+DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
 PROCESS-NAME,"/Applications/GitHub Copilot.app/"
 
 # NAME: Copilot
