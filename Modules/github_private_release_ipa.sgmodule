@@ -1,15 +1,12 @@
 #!name=GitHub API 认证与私有 Release IPA 下载
-#!desc=自动为所有 api.github.com 请求注入 GitHub PAT，并通过 GitHub Release Assets API 下载指定账号下有权限仓库的 IPA；不修改 GitHub 原生网页。Token 由本地模块参数提供，请勿分享填写后的模块配置。
+#!desc=自动为未携带 Authorization 的非 GitHub Mobile api.github.com 请求补充 GitHub PAT，并通过 GitHub Release Assets API 下载指定账号下有权限仓库的 IPA；不覆盖客户端已有认证，不修改 GitHub 原生网页。Token 由本地模块参数提供，请勿分享填写后的模块配置。
 #!author=Ssiswent
 #!category=GitHub 工具
 #!arguments=Owner:Ssiswent,Token:REPLACE_ME
-#!arguments-desc=Owner：GitHub 用户名或组织名（* 表示任意有权限的账号，仅用于 Release IPA 下载）；Token：具备目标仓库读取权限的 GitHub PAT，不含 Bearer 前缀。该 Token 会覆盖所有 api.github.com 请求中的 Authorization。
-
-[Header Rewrite]
-http-request ^https:\/\/api\.github\.com(?:[/?]|$) header-del Authorization
-http-request ^https:\/\/api\.github\.com(?:[/?]|$) header-add Authorization "Bearer {{{Token}}}"
+#!arguments-desc=Owner：GitHub 用户名或组织名（* 表示任意有权限的账号，仅用于 Release IPA 下载）；Token：具备目标仓库读取权限的 GitHub PAT，不含 Bearer 前缀。仅在 api.github.com 请求未携带 Authorization 且不属于 GitHub Mobile 时补充。
 
 [Script]
+GitHub_API_Token_If_Absent = type=http-request,pattern=^https:\/\/api\.github\.com(?:[/?]|$),script-path=https://raw.githubusercontent.com/Ssiswent/Surge/d08dd6513e0781f6dc2920a946da4c10abeeb332/Scripts/github_api_token_if_absent.js,argument="{{{Token}}}",requires-body=false,timeout=5
 GitHub_Private_Release_IPA = type=http-request,pattern=^https:\/\/github\.com\/[^/?#]+\/[^/?#]+\/releases\/download\/[^?#]+\.ipa(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/Ssiswent/Surge/e01bee4b1ceafca03003c44aeb3ff58fe15c340a/Scripts/github_private_release_ipa.js,argument="{{{Owner}}}|{{{Token}}}",requires-body=false,timeout=25
 
 [MITM]
