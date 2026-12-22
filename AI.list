@@ -139,6 +139,23 @@ DOMAIN,jules.google.com
 DOMAIN-KEYWORD,labs.google
 DOMAIN,makersuite.google.com
 
+# Google Antigravity (App, web, CLI and IDE extensions)
+# https://antigravity.google/docs/business/networking/
+# Google API, release storage and profile hosts are covered by the suffixes below.
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN,antigravity-unleash.goog
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+
+# Shared sign-in, binary downloads and extension/app distribution
+DOMAIN,accounts.google.com
+DOMAIN,auth.cloud.google
+DOMAIN,edgedl.me.gvt1.com
+DOMAIN,chromewebstore.google.com
+DOMAIN,marketplace.visualstudio.com
+DOMAIN,play.google.com
+
 # NotebookLM
 DOMAIN-KEYWORD,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google
