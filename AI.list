@@ -179,6 +179,59 @@ DOMAIN-SUFFIX,googletagmanager.com
 DOMAIN-SUFFIX,googleusercontent.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 
+# Antigravity, Gemini and Cloud Code
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,google.dev
+DOMAIN-SUFFIX,goog
+
+# Google China and Hong Kong domains and Safe Browsing
+DOMAIN,safebrowsing.googleapis.com
+DOMAIN-SUFFIX,services.googleapis.cn
+DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,gstatic.cn
+DOMAIN-SUFFIX,google.cn
+DOMAIN-SUFFIX,google.com.hk
+
+# Google services, account, Gmail and YouTube
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,google
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,googlevideo.com
+
+# Google infrastructure, downloads, analytics and services
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt3.com
+DOMAIN-SUFFIX,1e100.net
+DOMAIN-SUFFIX,g.co
+DOMAIN-SUFFIX,goo.gl
+DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,chrome.com
+DOMAIN-SUFFIX,chromium.org
+DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-SUFFIX,firebaseapp.com
+DOMAIN-SUFFIX,crashlytics.com
+DOMAIN-SUFFIX,googletagservices.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,app-measurement.com
+DOMAIN-SUFFIX,blogger.com
+DOMAIN-SUFFIX,blogspot.com
+DOMAIN-SUFFIX,web.dev
+DOMAIN-KEYWORD,google
+DOMAIN-KEYWORD,gmail
+
 # ================================================================
 # 05. Microsoft AI
 # ================================================================
