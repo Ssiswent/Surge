@@ -1,3 +1,11 @@
+# AppleFlow: Siri voice, dictation and search use DIRECT with real DNS answers.
+# https://github.com/Kianuni/AppleFlow/blob/main/rules/surge/Siri-Direct.list
+DOMAIN-SUFFIX,guzzoni.apple.com
+DOMAIN-SUFFIX,siri.apple.com
+DOMAIN,dejavu.apple.com
+DOMAIN,sequoia.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+
 PROCESS-NAME,"/Applications/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/MacOS/Slack Helper"
 PROCESS-NAME,"/Applications/Slack.app/Contents/MacOS/Slack"
 DOMAIN-SUFFIX,ninjase.qa.atomictitan.dev

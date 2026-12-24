@@ -269,16 +269,10 @@ DOMAIN,self.events.data.microsoft.com
 # 06. Apple Intelligence
 # ================================================================
 
-# Siri, location services and assets
-DOMAIN-SUFFIX,apps.mzstatic.com
-DOMAIN-SUFFIX,gateway.icloud.com
+# AppleFlow: Apple Intelligence eligibility, Siri AI inference and PCC/Private Relay.
+# The Siri voice/search exceptions are in Direct.list and take precedence.
+# https://github.com/Kianuni/AppleFlow/blob/main/rules/surge/Apple-PCC.list
 DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
-DOMAIN,guzzoni.apple.com
-DOMAIN-SUFFIX,ls.apple.com
-DOMAIN-KEYWORD,siri
-DOMAIN-SUFFIX,smoot.apple.com
-
-# Private Relay and relay infrastructure
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
@@ -290,51 +284,44 @@ DOMAIN-SUFFIX,mask-h2.icloud.com
 DOMAIN,mask-t.apple-dns.net
 DOMAIN,mask.apple-dns.net
 DOMAIN-SUFFIX,mask.icloud.com
-
-# Sources: Apple enterprise networking, ddgksf2013/Filter, SukkaW/Surge,
-# LinkPass888/Surge, stvnzhou86/Apple-SiriAI and Badakonpro/AppleIntelligence-Rules.
-# Apple Intelligence, Siri and eligibility
-DOMAIN-SUFFIX,siri.apple.com
 DOMAIN,api-siri-prod.apple.com
 DOMAIN-SUFFIX,api-siri-prod.apple.com
 DOMAIN,ropes.apple.com
 DOMAIN-SUFFIX,intelligence.apple.com
 DOMAIN,eligibility.apple.com
-DOMAIN,gdmf.apple.com
-DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN,gateway.icloud.com
-
-# Private Cloud Compute and Private Relay
 DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN,cp4.cloudflare.com
-DOMAIN-KEYWORD,apple-relay
-DOMAIN-KEYWORD,apple-carry-relay
 DOMAIN,mask.icloud.com
 DOMAIN,mask-h2.icloud.com
 DOMAIN-SUFFIX,issuer.apple.com
-
-# Eligibility and shared Apple component downloads
 DOMAIN-SUFFIX,eligibility.apple
-DOMAIN,gdmf-ados.apple.com
-DOMAIN,mesu.apple.com
-DOMAIN,updates.cdn-apple.com
-
-# Additional Siri and relay endpoints from community rules
 DOMAIN-SUFFIX,genai.apple.com
-DOMAIN,seed.siri.apple.com
-DOMAIN-SUFFIX,guzzoni-apple-com.v.aaplimg.com
-DOMAIN,dejavu.apple.com
-DOMAIN,sequoia.apple.com
 DOMAIN,mask-api.fe2.apple-dns.net
 DOMAIN,apple-carry-relay.cloudflare.com
 DOMAIN-SUFFIX,mask-api.icloud.com
 DOMAIN-SUFFIX,mask.apple-dns.net
 DOMAIN-SUFFIX,mask-api.fe.apple-dns.net
 DOMAIN-SUFFIX,mask-t.apple-dns.net
+
+# AppleFlow PCC additions: device content, token gateway and Photos Clean Up.
+DOMAIN-SUFFIX,smp-device-content.apple.com
+DOMAIN-SUFFIX,ropes.apple.com
+DOMAIN,ss-cleanup-proxy-prod.us-east-1m.app.apple.com
+DOMAIN-SUFFIX,app.apple.com
+DOMAIN,apple-relay.mask.apple-dns.net
+
+# AppleFlow external AI extensions: explicit names alongside existing AI coverage.
+# https://github.com/Kianuni/AppleFlow/blob/main/rules/surge/Apple-AI-Ext.list
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
+DOMAIN,lens.google.com
+DOMAIN,gemini.gstatic.com
+DOMAIN,proactivebackend-pa.googleapis.com
+DOMAIN,robinfrontend-pa.googleapis.com
 
 # ================================================================
 # 07. AI development tools
