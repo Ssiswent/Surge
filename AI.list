@@ -322,7 +322,6 @@ DOMAIN-SUFFIX,eligibility.apple
 DOMAIN,gdmf-ados.apple.com
 DOMAIN,mesu.apple.com
 DOMAIN,updates.cdn-apple.com
-DOMAIN-SUFFIX,apple-cloudkit.com
 
 # Additional Siri and relay endpoints from community rules
 DOMAIN-SUFFIX,genai.apple.com
